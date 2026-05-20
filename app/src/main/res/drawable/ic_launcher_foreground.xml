@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Camera Body Silhouette Centered -->
+    <path
+        android:pathData="M30,36h12l3,-5h18l3,5h12c3.3,0 6,2.7 6,6v26c0,3.3 -2.7,6 -6,6H30c-3.3,0 -6,-2.7 -6,-6V42c0,-3.3 2.7,-6 6,-6z"
+        android:fillColor="#FFFFFF" />
+    <!-- Camera Outer Iris Ring -->
+    <path
+        android:pathData="M54,58m-15,0a15,15 0,1 1,30 0a15,15 0,1 1,-30 0"
+        android:fillColor="#1A1A1C" />
+    <!-- Camera Golden Core Iris (GCam signature lens core!) -->
+    <path
+        android:pathData="M54,58m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0"
+        android:fillColor="#FFB300" />
+    <!-- Flash Light Indicator Point -->
+    <path
+        android:pathData="M72,44m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0"
+        android:fillColor="#81C784" />
+</vector>

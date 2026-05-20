@@ -1,0 +1,6 @@
+{
+  "name": "GCam Pro",
+  "description": "Une application d'appareil photo avancée inspirée de GCam, avec contrôle précis du zoom, des filtres, et de la colorimétrie en temps réel sur l'aperçu et le rendu final.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
